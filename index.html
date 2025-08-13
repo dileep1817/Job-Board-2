@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Board</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f7fa;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: linear-gradient(135deg, #0072ff, #00c6ff);
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        header p {
+            font-size: 1.2rem;
+            margin-top: 5px;
+        }
+        .job-listings {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 30px;
+        }
+        .job {
+            background-color: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .job:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+        }
+        .job h2 {
+            color: #0072ff;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+        .job p {
+            color: #333;
+            margin: 5px 0;
+        }
+        .apply-btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 15px;
+            background: linear-gradient(135deg, #00c6ff, #0072ff);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+        .apply-btn:hover {
+            background: linear-gradient(135deg, #0072ff, #00c6ff);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🚀 Job Board</h1>
+        <p>Find your dream job today!</p>
+    </header>
+
+    <section class="job-listings">
+        <div class="job">
+            <h2>Frontend Developer</h2>
+            <p>Experience: 2+ years</p>
+            <a href="companies.html" class="apply-btn">Apply Now</a>
+        </div>
+        <div class="job">
+            <h2>Backend Developer</h2>
+            <p>Experience: 3+ years</p>
+            <a href="companies.html" class="apply-btn">Apply Now</a>
+        </div>
+        <div class="job">
+            <h2>UI/UX Designer</h2>
+            <p>Experience: 1+ year</p>
+            <a href="companies.html" class="apply-btn">Apply Now</a>
+        </div>
+        <div class="job">
+            <h2>Data Scientist</h2>
+            <p>Experience: 2-5 years</p>
+            <a href="companies.html" class="apply-btn">Apply Now</a>
+        </div>
+        <div class="job">
+            <h2>DevOps Engineer</h2>
+            <p>Experience: 3+ years</p>
+            <a href="companies.html" class="apply-btn">Apply Now</a>
+        </div>
+        <div class="job">
+            <h2>Mobile App Developer</h2>
+            <p>Experience: 2+ years</p>
+            <a href="companies.html" class="apply-btn">Apply Now</a>
+        </div>
+    </section>
+</body>
+</html>
